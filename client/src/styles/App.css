@@ -1,0 +1,10 @@
+.app {
+  min-height: 100vh;
+  background-color: var(--background-color);
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding: 0;
+  }
+}

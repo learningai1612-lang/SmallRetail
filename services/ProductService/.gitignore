@@ -1,0 +1,43 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Migrations (auto-generated)
+# src/Infrastructure/Data/Migrations/*.cs
+# Don't ignore migrations - they should be in source control
+
+# Local database
+*.mdf
+*.ldf
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Application Insights instrumentation key
+appsettings.Production.json
+appsettings.*.local.json
+
+# Environment files
+.env
+.env.local
+
+# Build outputs
+publish/
+dist/
+
+# Package manager
+packages/
